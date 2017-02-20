@@ -1,1 +1,1 @@
-Welcome to the LS-DOS-2017 wiki!
+Welcome to the **LS-DOS 2017 Wiki!**
